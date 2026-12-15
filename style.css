@@ -1,0 +1,24 @@
+:root{
+    --bg:#0e1b2e;
+    --card:#162844;
+    --line:#2a4166;
+    --text:#e8eef7;
+    --muted:#9fb1cc;
+    --accent:#ffb547;
+}
+
+*{box-sizing:border-box;margin:0}
+
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font:16px/1.65 Figtree,system-ui,sans-serif;
+}
+
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+p{color:var(--muted);max-width:62ch}
+
