@@ -88,4 +88,34 @@ nav{
     .btn:hover{transform: translateY(-3PX);}
     .solid{background:var(--accent);color:var(--bg)
     }
-    #tentang p+p{margin-top:14px}
+    #tentang 
+    p+p{margin-top:14px}
+    
+    .grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));
+  gap:22px;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow:hidden;
+  transition:.2s;
+  text-align:left;
+  color:inherit;
+  font:inherit;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card div{padding:16px 18px}
+
+#certs .card{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+}
+
+button.card{cursor:zoom-in}
