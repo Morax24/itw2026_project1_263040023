@@ -86,4 +86,6 @@ nav{
         transition:.2s;
     }
     .btn:hover{transform: translateY(-3PX);}
-    .solid{background:var(--accent);color:var(--bg)}
+    .solid{background:var(--accent);color:var(--bg)
+    }
+    #tentang p+p{margin-top:14px}
