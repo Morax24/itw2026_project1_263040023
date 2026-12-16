@@ -151,6 +151,7 @@ button.card{cursor:zoom-in}
   font-weight:600;
   transition:.2s;
 }
+
 .skills div:hover{transform:translateY(-4px);border-color:var(--accent)}
 .skills i{
   width:56px;
@@ -161,3 +162,36 @@ button.card{cursor:zoom-in}
   font-size:52px;
   line-height:1;
 }
+
+.school{
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:32px;
+  align-items:center;
+}
+.school img{
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.contacts{
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));
+}
+.contacts a{
+  display:flex;
+  gap:14px;
+  align-items:center;
+  padding:18px;
+  overflow-wrap:anywhere;
+}
+.contacts i,.contacts svg{font-size:30px;width:32px;flex:none}
+
+footer{
+  border-top:1px solid var(--line);
+  padding:24px 0;
+  text-align:center;
+  color:var(--muted);
+}
+
