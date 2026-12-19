@@ -235,3 +235,26 @@ dialog::backdrop{background:#000c}
   #menu.open{display:block}
   #menu a{display:block;margin:0;padding:10px 0}
 }
+
+@media(max-width:760px){
+  .hero,.school{grid-template-columns:1fr}
+  .photo{order:-1;max-width:220px}
+  .skills{grid-template-columns:repeat(3,1fr);gap:12px}
+}
+
+@media(max-width:420px){
+  .skills{grid-template-columns:repeat(2,1fr)}
+}
+
+:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{
+    animation:none!important;
+    transition:none!important;
+    scroll-behavior:auto!important;
+  }
+}
