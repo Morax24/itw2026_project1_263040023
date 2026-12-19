@@ -163,35 +163,51 @@ button.card{cursor:zoom-in}
   line-height:1;
 }
 
-.school{
-  display:grid;
-  grid-template-columns:1.3fr 1fr;
-  gap:32px;
-  align-items:center;
-}
-.school img{
-  width:100%;
-  aspect-ratio:16/9;
-  object-fit:cover;
-  border-radius:12px;
+.contacts {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-.contacts{
-  grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));
-}
-.contacts a{
-  display:flex;
-  gap:14px;
-  align-items:center;
-  padding:18px;
-  overflow-wrap:anywhere;
-}
-.contacts i,.contacts svg{font-size:30px;width:32px;flex:none}
-
-footer{
-  border-top:1px solid var(--line);
-  padding:24px 0;
-  text-align:center;
-  color:var(--muted);
+.contacts a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    flex: 0 0 65px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    font-size: 32px;
+    transition: .2s;
 }
 
+.contacts a:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+@media (max-width: 600px) {
+    .contacts {
+        gap: 14px;
+    }
+
+    .contacts a {
+        width: 55px;
+        height: 55px;
+        flex-basis: 55px;
+        font-size: 27px;
+    }
+}
+
+dialog{
+  margin:auto;
+  border:0;
+  background:none;
+  max-width:94vw;
+}
+dialog img{max-height:85vh;border-radius:8px}
+dialog::backdrop{background:#000c}
