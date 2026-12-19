@@ -211,3 +211,12 @@ dialog{
 }
 dialog img{max-height:85vh;border-radius:8px}
 dialog::backdrop{background:#000c}
+
+dialog{
+  margin:auto;
+  border:0;
+  background:none;
+  max-width:94vw;
+}
+dialog img{max-height:85vh;border-radius:8px}
+dialog::backdrop{background:#000c}

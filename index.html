@@ -92,7 +92,10 @@
 <footer>© 2026 Ferrari Prayoga</footer>
 </main>
 <dialog id="zoom"><img alt="Sertifikat diperbesar"></dialog>
+<dialog id="zoom"><img alt="Sertifikat diperbesar"></dialog>
+
 <script>
+  
 const certs = [1,2,3,4].map(n => ({
   title: `Judul Sertifikat ${n}`,
   desc: "Tulis penerbit, tahun, dan isi singkat sertifikat.",
@@ -154,6 +157,8 @@ document.querySelectorAll("img[data-label]").forEach(img => {
   img.addEventListener("error", () => placeholder(img), { once: true });
   if (img.complete && !img.naturalWidth) placeholder(img);
 });
+
+
 </script>
 </body>
 </html>
