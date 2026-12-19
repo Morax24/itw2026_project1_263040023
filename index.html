@@ -158,6 +158,9 @@ document.querySelectorAll("img[data-label]").forEach(img => {
   if (img.complete && !img.naturalWidth) placeholder(img);
 });
 
+const menu = document.getElementById("menu");
+document.getElementById("toggle").onclick = () => menu.classList.toggle("open");
+menu.onclick = () => menu.classList.remove("open");
 
 </script>
 </body>

@@ -220,3 +220,18 @@ dialog{
 }
 dialog img{max-height:85vh;border-radius:8px}
 dialog::backdrop{background:#000c}
+
+@media(max-width:760px){
+  #toggle{display:block}
+  #menu{
+    display:none;
+    position:absolute;
+    top:64px;
+    left:0;
+    right:0;
+    background:var(--card);
+    padding:8px 4%;
+  }
+  #menu.open{display:block}
+  #menu a{display:block;margin:0;padding:10px 0}
+}
