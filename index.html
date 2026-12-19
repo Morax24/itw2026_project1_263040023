@@ -3,32 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portofolio</title>
+  <title>Portofolio — Ferrari Prayoga</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
-  <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Figtree:wght@400;600&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <nav>
-    <a href="#home"><b>FPS</b></a>
-    <button id="toggle" aria-label="Buka menu">=</button>
+  <nav class="wrap">
+    <a href="#home"><b>PORTOFOLIO</b></a>
+    <button id="toggle" aria-label="Buka menu">☰</button>
     <div id="menu">
-        <a href="#tentang">Tentang</a>
-        <a href="#sertifikat">Sertifikat</a>
-        <a href="#proyek">Proyek</a>
-        <a href="#keahlian">Keahlian</a>
-        <a href="#pendidikan">Pendidikan</a>
-        <a href="#kontak">Kontak</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#sertifikat">Sertifikat</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#kontak">Kontak</a>
     </div>
-    </nav>
+  </nav>
 </header>
-<main>
+
+<main class="wrap">
+
 <section id="home" class="hero">
   <div>
-    <h1>Ferrari Prayoga S</h1>
+    <h1>Ferrari Prayoga Setiyawan</h1>
     <div class="role">253040023</div>
     <p>Saya seorang calon engineer yang tertarik dalam pengembangan perangkat lunak dan teknologi informasi.</p>
     <a class="btn solid" href="#proyek">Lihat Portofolio</a>
@@ -36,29 +38,110 @@
   </div>
   <img class="photo" src="images/pp.jpg" alt="Foto Ferrari Prayoga" data-label="Foto Profil">
 </section>
+
 <section id="tentang">
   <h2>Tentang saya</h2>
   <p>Saya Mahasiswa Teknik di Universitas Pasundan. Saya masih belajar dan tertarik membangun dan mengembangkan aplikasi web secara menyeluruh, baik frontend maupun backend.</p>
-  <p><b>Nama :</b> Ferrari Prayoga S<br>
+  <p>
+    <b>Nama :</b> Ferrari Prayoga S<br>
     <b>NIM :</b> 263040023<br>
-    <b>Kelas :</b> A</p>
+    <b>Kelas :</b> A
+  </p>
 </section>
+
+<!-- ================= SERTIFIKAT (4 kolom, hanya judul) ================= -->
 <section id="sertifikat">
   <h2>Sertifikat</h2>
-  <div class="grid" id="certs"></div>
+  <div class="grid" id="certs">
+
+    <button class="card">
+      <img src="images/sertifikat-1.jpg" alt="Sertifikat AI Code.org" data-label="Sertifikat AI Code.org">
+      <div>
+        <h3>Sertifikat AI Code.org</h3>
+      </div>
+    </button>
+
+    <button class="card">
+      <img src="images/sertifikat-2.jpg" alt="Sertifikat AI Course" data-label="Sertifikat AI Course">
+      <div>
+        <h3>Sertifikat AI Course</h3>
+      </div>
+    </button>
+
+    <button class="card">
+      <img src="images/sertifikat-3.jpg" alt="Sertifikat Sekolah" data-label="Sertifikat Sekolah">
+      <div>
+        <h3>Sertifikat Sekolah</h3>
+      </div>
+    </button>
+
+    <button class="card">
+      <img src="images/sertifikat-4.jpg" alt="Sertifikat PKL" data-label="Sertifikat PKL">
+      <div>
+        <h3>Sertifikat PKL</h3>
+      </div>
+    </button>
+
+  </div>
 </section>
+
+<!-- ================= PROYEK (2 kolom, hanya judul + tag) ================= -->
 <section id="proyek">
   <h2>Proyek website</h2>
-  <div class="grid" id="projects"></div>
+  <div class="grid" id="projects">
+
+    <a class="card" href="#">
+      <img src="images/proyek-1.jpg" alt="Proyek 1" data-label="Proyek 1">
+      <div>
+        <h3>Nama Proyek 1</h3>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="card" href="#">
+      <img src="images/proyek-2.jpg" alt="Proyek 2" data-label="Proyek 2">
+      <div>
+        <h3>Nama Proyek 2</h3>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>PHP</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="card" href="#">
+      <img src="images/proyek-3.jpg" alt="Proyek 3" data-label="Proyek 3">
+      <div>
+        <h3>Nama Proyek 3</h3>
+        <div class="tags">
+          <span>React</span><span>Node.js</span><span>MySQL</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="card" href="#">
+      <img src="images/proyek-4.jpg" alt="Proyek 4" data-label="Proyek 4">
+      <div>
+        <h3>Nama Proyek 4</h3>
+        <div class="tags">
+          <span>Laravel</span><span>MySQL</span><span>Git</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
 </section>
+
 <section id="keahlian">
   <h2>Keahlian dan teknologi</h2>
   <div class="skills" id="skills"></div>
 </section>
+
 <section id="pendidikan">
   <h2>Riwayat pendidikan</h2>
   <div class="school">
-    <img src="images/sekolah.jpg" alt="Gedung SMKN 11 Bandung" data-label="Foto SMKN 11 Bandung">
+    <img src="images/smk.png" alt="Gedung SMKN 11 Bandung" data-label="Foto SMKN 11 Bandung">
     <div>
       <h3>SMKN 11 Bandung</h3>
       <p>Sekolah menengah kejuruan negeri di Kota Bandung, tempat saya menempuh pendidikan vokasi.</p>
@@ -68,48 +151,53 @@
 </section>
 
 <section id="kontak">
-    <h2>Hubungi saya</h2>
-    <div class="contacts">
-        <a href="https://wa.me/628986908167" target="_blank" rel="noopener" aria-label="WhatsApp">
-            <i class="fa-brands fa-whatsapp"></i>
-        </a>
-
-        <a href="mailto:ferrariprayoga6@gmail.com" aria-label="Gmail">
-            <i class="fa-solid fa-envelope"></i>
-        </a>
-
-        <a href="https://github.com/Morax24" target="_blank" rel="noopener" aria-label="GitHub">
-            <i class="fa-brands fa-github"></i>
-        </a>
-
-        <a href="https://www.instagram.com/wnplay_" target="_blank" rel="noopener" aria-label="Instagram">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-    </div>
+  <h2>Hubungi saya</h2>
+  <div class="contacts">
+    <a data-href="https://wa.me/628986908167" data-target="_blank" aria-label="WhatsApp" style="cursor:pointer">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a data-href="mailto:ferrariprayoga6@gmail.com" aria-label="Gmail" style="cursor:pointer">
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+    <a data-href="https://github.com/Morax24" data-target="_blank" aria-label="GitHub" style="cursor:pointer">
+      <i class="fa-brands fa-github"></i>
+    </a>
+    <a data-href="https://www.instagram.com/wnplay_" data-target="_blank" aria-label="Instagram" style="cursor:pointer">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+  </div>
 </section>
+
 </main>
 
 <footer>© 2026 Ferrari Prayoga</footer>
-</main>
-<dialog id="zoom"><img alt="Sertifikat diperbesar"></dialog>
+
 <dialog id="zoom"><img alt="Sertifikat diperbesar"></dialog>
 
 <script>
-  
-const certs = [1,2,3,4].map(n => ({
-  title: `Judul Sertifikat ${n}`,
-  desc: "Tulis penerbit, tahun, dan isi singkat sertifikat.",
-  img: `images/sertifikat-${n}.jpg`
-}));
+/* ===== KONTAK: buka link tanpa menampilkan URL di pojok kiri bawah ===== */
+document.querySelectorAll(".contacts a").forEach(a => {
+  a.addEventListener("click", () => {
+    const url = a.dataset.href;
+    if (!url) return;
+    if (a.dataset.target === "_blank") {
+      window.open(url, "_blank", "noopener");
+    } else {
+      window.location.href = url;
+    }
+  });
+});
 
-const projects = [1,2,3,4].map(n => ({
-  title: `Nama Proyek ${n}`,
-  desc: "Jelaskan fungsi website ini dalam satu atau dua kalimat.",
-  tech: ["HTML", "CSS", "JavaScript"],
-  url: "#",
-  img: `images/proyek-${n}.jpg`
-}));
+/* ===== PROTEKSI RINGAN (opsional) ===== */
+document.addEventListener("contextmenu", e => e.preventDefault());
 
+document.addEventListener("keydown", e => {
+  if (e.key === "F12") e.preventDefault();
+  if (e.ctrlKey && e.shiftKey && ["I","J","C"].includes(e.key.toUpperCase())) e.preventDefault();
+  if (e.ctrlKey && e.key.toLowerCase() === "u") e.preventDefault();
+});
+
+/* ===== SKILLS ===== */
 const skills = [
   ["HTML","html5-plain"],["CSS","css3-plain"],["JavaScript","javascript-plain"],
   ["PHP","php-plain"],["Laravel","laravel-original"],["Node.js","nodejs-plain"],
@@ -117,18 +205,11 @@ const skills = [
   ["GitHub","github-original"]
 ];
 
-document.getElementById("certs").innerHTML = certs.map(c =>
-  `<button class="card"><img src="${c.img}" alt="${c.title}" data-label="${c.title}"><div><h3>${c.title}</h3><p>${c.desc}</p></div></button>`
-).join("");
-
-document.getElementById("projects").innerHTML = projects.map(p =>
-  `<a class="card" href="${p.url}" ${p.url !== "#" ? 'target="_blank" rel="noopener"' : ""}><img src="${p.img}" alt="${p.title}" data-label="${p.title}"><div><h3>${p.title}</h3><p>${p.desc}</p><div class="tags" style="padding:0">${p.tech.map(t => `<span>${t}</span>`).join("")}</div></div></a>`
-).join("");
-
 document.getElementById("skills").innerHTML = skills.map(([name, icon]) =>
   `<div><i class="devicon-${icon}${name === "GitHub" ? "" : " colored"}"></i>${name}</div>`
 ).join("");
 
+/* ===== PLACEHOLDER GAMBAR ===== */
 function placeholder(img){
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="${img.classList.contains("photo") ? 640 : 400}"><rect width="100%" height="100%" fill="#22375a"/><text x="50%" y="50%" fill="#9fb1cc" font-family="sans-serif" font-size="30" text-anchor="middle">${img.dataset.label}</text></svg>`;
   img.src = "data:image/svg+xml," + encodeURIComponent(svg);
@@ -139,6 +220,7 @@ document.querySelectorAll("img[data-label]").forEach(img => {
   if (img.complete && !img.naturalWidth) placeholder(img);
 });
 
+/* ===== MODAL ZOOM SERTIFIKAT ===== */
 const zoom = document.getElementById("zoom");
 document.getElementById("certs").addEventListener("click", e => {
   const card = e.target.closest(".card");
@@ -148,20 +230,10 @@ document.getElementById("certs").addEventListener("click", e => {
 });
 zoom.addEventListener("click", () => zoom.close());
 
-function placeholder(img){
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="${img.classList.contains("photo") ? 640 : 400}"><rect width="100%" height="100%" fill="#22375a"/><text x="50%" y="50%" fill="#9fb1cc" font-family="sans-serif" font-size="30" text-anchor="middle">${img.dataset.label}</text></svg>`;
-  img.src = "data:image/svg+xml," + encodeURIComponent(svg);
-}
-
-document.querySelectorAll("img[data-label]").forEach(img => {
-  img.addEventListener("error", () => placeholder(img), { once: true });
-  if (img.complete && !img.naturalWidth) placeholder(img);
-});
-
+/* ===== MENU MOBILE ===== */
 const menu = document.getElementById("menu");
 document.getElementById("toggle").onclick = () => menu.classList.toggle("open");
 menu.onclick = () => menu.classList.remove("open");
-
 </script>
 </body>
 </html>

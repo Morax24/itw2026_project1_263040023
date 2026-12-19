@@ -1,10 +1,10 @@
 :root{
-    --bg:#0e1b2e;
-    --card:#162844;
-    --line:#2a4166;
-    --text:#e8eef7;
-    --muted:#9fb1cc;
-    --accent:#ffb547;
+  --bg:#0e1b2e;
+  --card:#162844;
+  --line:#2a4166;
+  --text:#e8eef7;
+  --muted:#9fb1cc;
+  --accent:#ffb547;
 }
 
 *{box-sizing:border-box;margin:0}
@@ -12,9 +12,9 @@
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 
 body{
-    background:var(--bg);
-    color:var(--text);
-    font:16px/1.65 Figtree,system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  font:16px/1.65 Figtree,system-ui,sans-serif;
 }
 
 h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2}
@@ -22,20 +22,21 @@ a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 p{color:var(--muted);max-width:62ch}
 
+/* ===== HEADER ===== */
 header{
-    position:sticky;
-    top:0;
-    z-index:5;
-    background:var(--bg);
-    border-bottom:1px solid var(--line);
-    }
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+}
 
 nav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    height:64px;
-    }
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  height:64px;
+}
 
 .wrap{width:min(1080px,92%);margin:auto}
 
@@ -43,58 +44,84 @@ nav{
 #menu a:hover{color:var(--accent)}
 
 #toggle{
-    display:none;
-    background:none;
-    border:0;
-    color:var(--text);
-    font-size:22px;
-    }
-    
-    section{padding:72px 0}
-    h2{font-size:1.8rem;margin-bottom:28px}
-    .hero{
-        display: grid;
-        grid-template-columns: 1.4fr 1fr;
-        gap: 48px;
-        align-items:center;
-    }
+  display:none;
+  background:none;
+  border:0;
+  color:var(--text);
+  font-size:22px;
+  cursor:pointer;
+}
 
-    h1{font-size: clamp(2.4rem, 6vw, 4rem)}
-    .role{
-        color: var(--accent);
-        font: 600 1.3rem Sora,sans-serif;
-        margin: 8px 0 16px;
-    }
+/* ===== SECTION UMUM ===== */
+section{padding:72px 0}
+main > section:first-child{padding-top:56px}
+h2{font-size:1.6rem;margin-bottom:22px}
 
-    .photo{
-        width: 100%;
-        max-width: 320px;
-        aspect-ratio: 1;
-        object-fit: cover;
-        border-radius: 16px;
-        border: 6px solid var(--accent);
-        justify-self: center;
-    }
-
-    .btn{
-        display: inline-block;
-        padding: 11px 22px;
-        border-radius: 8px;
-        background: 2px solid var(--accent);
-        font-weight: 600;
-        margin: 24px 10px 0 0;
-        transition:.2s;
-    }
-    .btn:hover{transform: translateY(-3PX);}
-    .solid{background:var(--accent);color:var(--bg)
-    }
-    #tentang 
-    p+p{margin-top:14px}
-    
-    .grid{
+/* ===== HERO ===== */
+.hero{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));
-  gap:22px;
+  grid-template-columns:1.4fr 1fr;
+  gap:48px;
+  align-items:center;
+}
+
+h1{font-size:clamp(2.4rem,6vw,4rem)}
+
+.role{
+  color:var(--accent);
+  font:600 1.3rem Sora,sans-serif;
+  margin:8px 0 16px;
+}
+
+.photo{
+  width:100%;
+  max-width:320px;
+  aspect-ratio:1;
+  object-fit:cover;
+  border-radius:16px;
+  border:6px solid var(--accent);
+  justify-self:center;
+}
+
+/* ===== TOMBOL ===== */
+.btn{
+  display:inline-block;
+  padding:11px 22px;
+  border-radius:8px;
+  border:2px solid var(--accent);   /* FIX: tadinya typo "background" */
+  font-weight:600;
+  margin:24px 10px 0 0;
+  transition:.2s;
+}
+.btn:hover{transform:translateY(-3px)}
+.solid{background:var(--accent);color:var(--bg)}
+
+/* ===== TENTANG ===== */
+#tentang p + p{margin-top:14px}
+
+/* ===== GRID & KARTU ===== */
+/* Grid default (untuk proyek: 2 kolom = 12 / 34) */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+  align-items:stretch;
+}
+
+/* Khusus sertifikat: 4 kolom = 1234 sejajar */
+/* Proyek: 2 kolom (12 / 34) */
+/* Grid default: proyek 2 kolom (12 / 34) */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+  align-items:stretch;
+}
+
+/* Sertifikat: 4 kolom (1234 sejajar) */
+#certs.grid{
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
 }
 
 .card{
@@ -106,33 +133,145 @@ nav{
   text-align:left;
   color:inherit;
   font:inherit;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+  padding:0;
 }
-.card:hover{transform:translateY(-5px);border-color:var(--accent)}
-.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.card div{padding:16px 18px}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:var(--accent);
+}
+
+.card img{
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  flex:none;
+}
+
+.card div{
+  padding:14px 16px 16px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  flex:1;
+}
+
+.card h3{font-size:1rem;margin:0}
+
+/* Sertifikat: hanya judul, tanpa deskripsi */
+#certs .card{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+  width:100%;
+  cursor:zoom-in;
+}
+#certs .card div{
+  padding:10px 12px 12px;
+}
+#certs .card h3{
+  font-size:.9rem;
+  text-align:center;
+}
+#certs .card img{
+  aspect-ratio:16/10;
+}
+
+/* Tag proyek */
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-top:auto;
+  padding-top:10px;
+  font-size:.8rem;
+}
+.tags span{
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:2px 9px;
+  color:var(--muted);
+}
+
+/* Responsif */
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  #certs.grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:520px){
+  .grid,
+  #certs.grid{grid-template-columns:1fr}
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow:hidden;
+  transition:.2s;
+  text-align:left;
+  color:inherit;
+  font:inherit;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+  padding:0;               /* FIX: hilangkan padding bawaan button */
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:var(--accent);
+}
+
+.card img{
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  flex:none;
+}
+
+.card div{
+  padding:14px 16px 16px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  flex:1;
+}
+
+.card h3{font-size:1rem;margin:0}
+.card p{font-size:.9rem;line-height:1.5;margin:0}
 
 #certs .card{
   display:flex;
   flex-direction:column;
   align-items:stretch;
   justify-content:flex-start;
+  width:100%;
+  cursor:zoom-in;
 }
 
-button.card{cursor:zoom-in}
-
+/* ===== TAG ===== */
 .tags{
   display:flex;
   flex-wrap:wrap;
-  gap:8px;
-  margin-top:12px;
-  font-size:.85rem;
+  gap:6px;
+  margin-top:auto;
+  padding-top:10px;
+  font-size:.8rem;
 }
 .tags span{
   border:1px solid var(--line);
   border-radius:20px;
-  padding:2px 10px;
+  padding:2px 9px;
+  color:var(--muted);
 }
 
+/* ===== SKILLS ===== */
 .skills{
   display:grid;
   grid-template-columns:repeat(5,1fr);
@@ -151,7 +290,6 @@ button.card{cursor:zoom-in}
   font-weight:600;
   transition:.2s;
 }
-
 .skills div:hover{transform:translateY(-4px);border-color:var(--accent)}
 .skills i{
   width:56px;
@@ -163,46 +301,55 @@ button.card{cursor:zoom-in}
   line-height:1;
 }
 
-.contacts {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
+/* ===== PENDIDIKAN ===== */
+.school{
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:32px;
+  align-items:center;
+}
+.school img{
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  border-radius:12px;
 }
 
-.contacts a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 65px;
-    height: 65px;
-    flex: 0 0 65px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    font-size: 32px;
-    transition: .2s;
+/* ===== KONTAK ===== */
+.contacts{
+  display:flex;
+  justify-content:flex-start;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
+}
+.contacts a{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:65px;
+  height:65px;
+  flex:0 0 65px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  font-size:32px;
+  transition:.2s;
+}
+.contacts a:hover{
+  transform:translateY(-5px);
+  border-color:var(--accent);
 }
 
-.contacts a:hover {
-    transform: translateY(-5px);
-    border-color: var(--accent);
+/* ===== FOOTER ===== */
+footer{
+  border-top:1px solid var(--line);
+  padding:24px 0;
+  text-align:center;
+  color:var(--muted);
 }
 
-@media (max-width: 600px) {
-    .contacts {
-        gap: 14px;
-    }
-
-    .contacts a {
-        width: 55px;
-        height: 55px;
-        flex-basis: 55px;
-        font-size: 27px;
-    }
-}
-
+/* ===== DIALOG ===== */
 dialog{
   margin:auto;
   border:0;
@@ -212,15 +359,7 @@ dialog{
 dialog img{max-height:85vh;border-radius:8px}
 dialog::backdrop{background:#000c}
 
-dialog{
-  margin:auto;
-  border:0;
-  background:none;
-  max-width:94vw;
-}
-dialog img{max-height:85vh;border-radius:8px}
-dialog::backdrop{background:#000c}
-
+/* ===== RESPONSIF ===== */
 @media(max-width:760px){
   #toggle{display:block}
   #menu{
@@ -234,12 +373,20 @@ dialog::backdrop{background:#000c}
   }
   #menu.open{display:block}
   #menu a{display:block;margin:0;padding:10px 0}
-}
 
-@media(max-width:760px){
   .hero,.school{grid-template-columns:1fr}
   .photo{order:-1;max-width:220px}
   .skills{grid-template-columns:repeat(3,1fr);gap:12px}
+}
+
+@media(max-width:600px){
+  .contacts{gap:14px}
+  .contacts a{
+    width:55px;
+    height:55px;
+    flex-basis:55px;
+    font-size:27px;
+  }
 }
 
 @media(max-width:420px){
