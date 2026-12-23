@@ -4,236 +4,139 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portofolio — Ferrari Prayoga</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <meta name="description" content="Portofolio pribadi Ferrari Prayoga, mahasiswa Teknik Informatika Universitas Pasundan.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e1b2e'/%3E%3Ctext x='50%25' y='55%25' font-family='sans-serif' font-size='28' font-weight='700' fill='%23ffb547' text-anchor='middle' dominant-baseline='middle'%3EFPS%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Figtree:wght@400;600&display=swap">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header>
   <nav class="wrap">
-    <a href="#home"><b>PORTOFOLIO</b></a>
-    <button id="toggle" aria-label="Buka menu">☰</button>
-    <div id="menu">
-      <a href="#tentang">Tentang</a>
-      <a href="#sertifikat">Sertifikat</a>
-      <a href="#proyek">Proyek</a>
-      <a href="#keahlian">Keahlian</a>
-      <a href="#pendidikan">Pendidikan</a>
-      <a href="#kontak">Kontak</a>
-    </div>
+    <a href="#home" class="brand"><b>Portofolio</b></a>
+
+    <!-- Hamburger -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Buka menu">
+      <span></span>
+    </label>
+
+    <ul class="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
   </nav>
 </header>
 
 <main class="wrap">
 
-<section id="home" class="hero">
-  <div>
-    <h1>Ferrari Prayoga Setiyawan</h1>
-    <div class="role">253040023</div>
-    <p>Saya seorang calon engineer yang tertarik dalam pengembangan perangkat lunak dan teknologi informasi.</p>
-    <a class="btn solid" href="#proyek">Lihat Portofolio</a>
-    <a class="btn" href="#kontak">Hubungi Saya</a>
-  </div>
-  <img class="photo" src="images/pp.jpg" alt="Foto Ferrari Prayoga" data-label="Foto Profil">
-</section>
-
-<section id="tentang">
-  <h2>Tentang saya</h2>
-  <p>Saya Mahasiswa Teknik di Universitas Pasundan. Saya masih belajar dan tertarik membangun dan mengembangkan aplikasi web secara menyeluruh, baik frontend maupun backend.</p>
-  <p>
-    <b>Nama :</b> Ferrari Prayoga S<br>
-    <b>NIM :</b> 263040023<br>
-    <b>Kelas :</b> A
-  </p>
-</section>
-
-<!-- ================= SERTIFIKAT (4 kolom, hanya judul) ================= -->
-<section id="sertifikat">
-  <h2>Sertifikat</h2>
-  <div class="grid" id="certs">
-
-    <button class="card">
-      <img src="images/sertifikat-1.jpg" alt="Sertifikat AI Code.org" data-label="Sertifikat AI Code.org">
-      <div>
-        <h3>Sertifikat AI Code.org</h3>
-      </div>
-    </button>
-
-    <button class="card">
-      <img src="images/sertifikat-2.jpg" alt="Sertifikat AI Course" data-label="Sertifikat AI Course">
-      <div>
-        <h3>Sertifikat AI Course</h3>
-      </div>
-    </button>
-
-    <button class="card">
-      <img src="images/sertifikat-3.jpg" alt="Sertifikat Sekolah" data-label="Sertifikat Sekolah">
-      <div>
-        <h3>Sertifikat Sekolah</h3>
-      </div>
-    </button>
-
-    <button class="card">
-      <img src="images/sertifikat-4.jpg" alt="Sertifikat PKL" data-label="Sertifikat PKL">
-      <div>
-        <h3>Sertifikat PKL</h3>
-      </div>
-    </button>
-
-  </div>
-</section>
-
-<!-- ================= PROYEK (2 kolom, hanya judul + tag) ================= -->
-<section id="proyek">
-  <h2>Proyek website</h2>
-  <div class="grid" id="projects">
-
-    <a class="card" href="#">
-      <img src="images/proyek-1.jpg" alt="Proyek 1" data-label="Proyek 1">
-      <div>
-        <h3>Nama Proyek 1</h3>
-        <div class="tags">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="card" href="#">
-      <img src="images/proyek-2.jpg" alt="Proyek 2" data-label="Proyek 2">
-      <div>
-        <h3>Nama Proyek 2</h3>
-        <div class="tags">
-          <span>HTML</span><span>CSS</span><span>PHP</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="card" href="#">
-      <img src="images/proyek-3.jpg" alt="Proyek 3" data-label="Proyek 3">
-      <div>
-        <h3>Nama Proyek 3</h3>
-        <div class="tags">
-          <span>React</span><span>Node.js</span><span>MySQL</span>
-        </div>
-      </div>
-    </a>
-
-    <a class="card" href="#">
-      <img src="images/proyek-4.jpg" alt="Proyek 4" data-label="Proyek 4">
-      <div>
-        <h3>Nama Proyek 4</h3>
-        <div class="tags">
-          <span>Laravel</span><span>MySQL</span><span>Git</span>
-        </div>
-      </div>
-    </a>
-
-  </div>
-</section>
-
-<section id="keahlian">
-  <h2>Keahlian dan teknologi</h2>
-  <div class="skills" id="skills"></div>
-</section>
-
-<section id="pendidikan">
-  <h2>Riwayat pendidikan</h2>
-  <div class="school">
-    <img src="images/smk.png" alt="Gedung SMKN 11 Bandung" data-label="Foto SMKN 11 Bandung">
+  <!-- 1. HERO -->
+  <section id="home" class="hero">
     <div>
-      <h3>SMKN 11 Bandung</h3>
-      <p>Sekolah menengah kejuruan negeri di Kota Bandung, tempat saya menempuh pendidikan vokasi.</p>
-      <a class="btn solid" href="https://smkn11bdg.sch.id/" target="_blank" rel="noopener">Kunjungi website sekolah</a>
+      <h1>Ferrari Prayoga S</h1>
+      <p class="role">Mahasiswa Teknik Informatika — Universitas Pasundan</p>
+      <p>Portofolio digital yang dapat diakses melalui internet dengan tujuan untuk menunjukan karya dan bakat Anda</p>
+      <a class="btn solid" href="#projects">Lihat Projects</a>
     </div>
-  </div>
-</section>
+    <img class="photo" src="img/pp.jpg" alt="Foto profil Ferrari Prayoga" width="320" height="320">
+  </section>
 
-<section id="kontak">
-  <h2>Hubungi saya</h2>
-  <div class="contacts">
-    <a data-href="https://wa.me/628986908167" data-target="_blank" aria-label="WhatsApp" style="cursor:pointer">
-      <i class="fa-brands fa-whatsapp"></i>
-    </a>
-    <a data-href="mailto:ferrariprayoga6@gmail.com" aria-label="Gmail" style="cursor:pointer">
-      <i class="fa-solid fa-envelope"></i>
-    </a>
-    <a data-href="https://github.com/Morax24" data-target="_blank" aria-label="GitHub" style="cursor:pointer">
-      <i class="fa-brands fa-github"></i>
-    </a>
-    <a data-href="https://www.instagram.com/wnplay_" data-target="_blank" aria-label="Instagram" style="cursor:pointer">
-      <i class="fa-brands fa-instagram"></i>
-    </a>
-  </div>
-</section>
+  <!-- 2. ABOUT -->
+  <section id="about">
+    <h2>About</h2>
+    <p>Saya mahasiswa Teknik Informatika di Universitas Pasundan. Saya sedang belajar membangun website dari tampilan sampai backend, dengan fokus pada HTML dan CSS yang rapi.</p>
+    <p><strong>Nama:</strong> Ferrari Prayoga S &nbsp;|&nbsp; <strong>NIM:</strong> 263040023 &nbsp;|&nbsp; <strong>Kelas:</strong> A</p>
+  </section>
+
+  <!-- 3. SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>PHP</li>
+      <li>Git</li>
+    </ul>
+  </section>
+
+  <!-- 4. PROJECTS (minimal 3) -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="img/proyek-1.jpg" alt="Portofolio pribadi" width="640" height="400">
+        <div class="card-body">
+          <h3>Portofolio Pribadi</h3>
+          <p>Website satu halaman untuk memperkenalkan diri, dibuat dengan HTML dan CSS.</p>
+          <a class="card-link" href="https://github.com/Morax24" target="_blank" rel="noopener">Lihat repository</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/proyek-2.jpg" alt="Website kedai kopi" width="640" height="400">
+        <div class="card-body">
+          <h3>Website Kedai Kopi</h3>
+          <p>Website multi-halaman untuk UMKM kuliner dengan menu dan form pesanan.</p>
+          <a class="card-link" href="https://github.com/Morax24" target="_blank" rel="noopener">Lihat repository</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/proyek-3.jpg" alt="Aplikasi catatan tugas" width="640" height="400">
+        <div class="card-body">
+          <h3>Aplikasi Catatan Tugas</h3>
+          <p>Halaman web sederhana untuk mencatat tugas harian mahasiswa.</p>
+          <a class="card-link" href="https://github.com/Morax24" target="_blank" rel="noopener">Lihat repository</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT (form wajib) -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-wrap">
+      <form class="contact-form" action="#" method="post">
+        <div class="field">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" required autocomplete="name">
+        </div>
+        <!-- div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </!-->
+        <div class="field">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4" required></textarea>
+        </div>
+        <a href="https://wa.me/6287874714186" target="_blank" class="btn solid">Kirim</a>
+      </form>
+
+      <ul class="contacts">
+        <li>
+          <a href="https://wa.me/628986908167" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25d366" d="M12 2a10 10 0 00-8.7 15L2 22l5.2-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8 8 0 1112 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 01-3.2-2.8c-.2-.3 0-.5.1-.6l.4-.4c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 00-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.7 2.7 4.2 3.7 2.4.9 2.4.6 2.9.6.4 0 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.4-.3z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:ferrariprayoga6@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffb547" d="M4 5h16a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V7a2 2 0 012-2zm0 2v.4l8 5.1 8-5.1V7H4zm16 10V9.6l-7.4 4.7a1 1 0 01-1.2 0L4 9.6V17h16z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Morax24" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#e8eef7" d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0012 2z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
 
 </main>
 
-<footer>© 2026 Ferrari Prayoga</footer>
-
-<dialog id="zoom"><img alt="Sertifikat diperbesar"></dialog>
-
-<script>
-/* ===== KONTAK: buka link tanpa menampilkan URL di pojok kiri bawah ===== */
-document.querySelectorAll(".contacts a").forEach(a => {
-  a.addEventListener("click", () => {
-    const url = a.dataset.href;
-    if (!url) return;
-    if (a.dataset.target === "_blank") {
-      window.open(url, "_blank", "noopener");
-    } else {
-      window.location.href = url;
-    }
-  });
-});
-
-/* ===== PROTEKSI RINGAN (opsional) ===== */
-document.addEventListener("contextmenu", e => e.preventDefault());
-
-document.addEventListener("keydown", e => {
-  if (e.key === "F12") e.preventDefault();
-  if (e.ctrlKey && e.shiftKey && ["I","J","C"].includes(e.key.toUpperCase())) e.preventDefault();
-  if (e.ctrlKey && e.key.toLowerCase() === "u") e.preventDefault();
-});
-
-/* ===== SKILLS ===== */
-const skills = [
-  ["HTML","html5-plain"],["CSS","css3-plain"],["JavaScript","javascript-plain"],
-  ["PHP","php-plain"],["Laravel","laravel-original"],["Node.js","nodejs-plain"],
-  ["React.js","react-original"],["MySQL","mysql-original"],["Git","git-plain"],
-  ["GitHub","github-original"]
-];
-
-document.getElementById("skills").innerHTML = skills.map(([name, icon]) =>
-  `<div><i class="devicon-${icon}${name === "GitHub" ? "" : " colored"}"></i>${name}</div>`
-).join("");
-
-/* ===== PLACEHOLDER GAMBAR ===== */
-function placeholder(img){
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="${img.classList.contains("photo") ? 640 : 400}"><rect width="100%" height="100%" fill="#22375a"/><text x="50%" y="50%" fill="#9fb1cc" font-family="sans-serif" font-size="30" text-anchor="middle">${img.dataset.label}</text></svg>`;
-  img.src = "data:image/svg+xml," + encodeURIComponent(svg);
-}
-
-document.querySelectorAll("img[data-label]").forEach(img => {
-  img.addEventListener("error", () => placeholder(img), { once: true });
-  if (img.complete && !img.naturalWidth) placeholder(img);
-});
-
-/* ===== MODAL ZOOM SERTIFIKAT ===== */
-const zoom = document.getElementById("zoom");
-document.getElementById("certs").addEventListener("click", e => {
-  const card = e.target.closest(".card");
-  if (!card) return;
-  zoom.firstElementChild.src = card.querySelector("img").src;
-  zoom.showModal();
-});
-zoom.addEventListener("click", () => zoom.close());
-
-/* ===== MENU MOBILE ===== */
-const menu = document.getElementById("menu");
-document.getElementById("toggle").onclick = () => menu.classList.toggle("open");
-menu.onclick = () => menu.classList.remove("open");
-</script>
+<footer><p>© 2026 Ferrari Prayoga</p></footer>
 </body>
 </html>
