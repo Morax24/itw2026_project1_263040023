@@ -88,7 +88,6 @@ nav{
   color:var(--accent);
 }
 
-/* HAMBURGER CSS MURNI */
 .nav-toggle{
   position:absolute;
   width:1px;
@@ -332,6 +331,7 @@ h1{
 }
 
 .field input,.field textarea{
+  resize:none;
   width:100%;
   padding:9px 11px;
   border-radius:8px;
