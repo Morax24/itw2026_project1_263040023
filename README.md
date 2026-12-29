@@ -20,10 +20,9 @@ Mengembangkan situs web portofolio pribadi bertema *dark mode* yang responsif da
 --text: #e8eef7;
 --muted: #9fb1cc;
 --accent: #ffb547;
-```
 Alasan pemilihan warna:
 Tema deep navy blue dipadukan dengan aksen amber/orange dipilih untuk menciptakan kesan profesional, modern, dan teknologis khas software engineer. Latar gelap memberikan kenyamanan visual (mengurangi kelelahan mata), sedangkan aksen oranye memberikan rasio kontras tinggi untuk menyorot tombol aksi, tautan, dan elemen penting.
-
+```
 Font
 Sora (Heading) & Figtree (Body text) via Google Fonts.
 
@@ -62,5 +61,5 @@ Tanggal	Tool	Untuk apa	Yang saya ambil
 ☑ Tanpa JavaScript (HTML & CSS murni, hamburger menu pakai CSS)
 ☑ CSS Variables di :root
 ☑ Responsif 360px / 768px / 1280px
-☑ Lighthouse 
-![Lighthouse Score](img/lighthouse.png)
+☑ Lighthouse
+https://img/lighthouse.png
