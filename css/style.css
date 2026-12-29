@@ -1,3 +1,5 @@
+
+/* VARIABEL */
 :root {
     --bg: #0e1b2e;
     --card: #162844;
@@ -7,9 +9,10 @@
     --accent: #ffb547;
     --font-body: "Figtree", sans-serif;
     --font-head: "Sora", sans-serif;
-    --header: 65px; /* tinggi header + garis */
+    --header: 65px;
 }
 
+/* RESET & GLOBAL */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -27,39 +30,14 @@ body {
     font: 16px/1.6 var(--font-body);
 }
 
-h1,
-h2,
-h3 {
-    font-family: var(--font-head);
-    line-height: 1.2;
-}
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.2; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; height: auto; }
+ul { list-style: none; }
+p { color: var(--muted); max-width: 62ch; }
+.wrap { width: min(1080px, 92%); margin-inline: auto; }
 
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
-
-ul {
-    list-style: none;
-}
-
-p {
-    color: var(--muted);
-    max-width: 62ch;
-}
-
-.wrap {
-    width: min(1080px, 92%);
-    margin-inline: auto;
-}
-
-/* HEADER */
+/* HEADER & NAVBAR */
 header {
     position: sticky;
     top: 0;
@@ -76,21 +54,11 @@ nav {
     position: relative;
 }
 
-.menu {
-    display: flex;
-    gap: 22px;
-}
+.menu { display: flex; gap: 22px; }
+.menu a { color: var(--muted); font-weight: 600; transition: .2s; }
+.menu a:hover { color: var(--accent); }
 
-.menu a {
-    color: var(--muted);
-    font-weight: 600;
-    transition: color 0.2s;
-}
-
-.menu a:hover {
-    color: var(--accent);
-}
-
+/* HAMBURGER MENU */
 .nav-toggle {
     position: absolute;
     width: 1px;
@@ -119,20 +87,11 @@ nav {
     border-radius: 2px;
 }
 
-.nav-toggle-label span {
-    top: 50%;
-    margin-top: -1.5px;
-}
+.nav-toggle-label span { top: 50%; margin-top: -1.5px; }
+.nav-toggle-label span::before { top: -9px; }
+.nav-toggle-label span::after { top: 9px; }
 
-.nav-toggle-label span::before {
-    top: -9px;
-}
-
-.nav-toggle-label span::after {
-    top: 9px;
-}
-
-/* SECTION: tiap section satu layar penuh + garis pembatas */
+/* SECTION */
 main > section {
     min-height: calc(100vh - var(--header));
     min-height: calc(100svh - var(--header));
@@ -142,14 +101,9 @@ main > section {
     justify-content: center;
 }
 
-main > section + section {
-    border-top: 1px solid var(--line);
-}
+main > section + section { border-top: 1px solid var(--line); }
 
-h2 {
-    font-size: 2rem;
-    margin-bottom: 28px;
-}
+h2 { font-size: 2rem; margin-bottom: 28px; }
 
 h2::after {
     content: "";
@@ -161,278 +115,185 @@ h2::after {
     border-radius: 2px;
 }
 
-#about p {
-    font-size: 1.1rem;
-    margin-bottom: 14px;
-}
-
-/* HERO */
-main > section.hero {
+/* HOME */
+main > .hero {
     display: grid;
     grid-template-columns: 1.4fr 1fr;
     gap: 40px;
-    align-items: center;
+    place-items: center stretch;
     align-content: center;
 }
 
 h1 {
     font-size: clamp(2.5rem, 6vw, 4.5rem);
-    animation: fade 0.8s ease-out both;
+    animation: fade .8s ease-out both;
 }
 
-.role {
-    color: var(--accent);
-    font-weight: 600;
-    margin: 8px 0 14px;
-}
-
-.intro {
-    margin-bottom: 8px;
-}
+.role { color: var(--accent); font-weight: 600; margin: 8px 0 14px; }
 
 .photo {
     width: 100%;
     max-width: 380px;
     aspect-ratio: 1;
     object-fit: cover;
-    border-radius: 16px;
     border: 6px solid var(--accent);
+    border-radius: 16px;
     justify-self: center;
     animation: fade 1s ease-out both;
 }
 
+/* ANIMASI */
 @keyframes fade {
-    from {
-        opacity: 0;
-        transform: translateY(16px);
-    }
-    to {
-        opacity: 1;
-        transform: none;
-    }
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: none; }
 }
+
+/* ABOUT */
+#about {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
+    align-content: center;
+    gap: 40px;
+}
+
+.about-photo {
+    width: 100%;
+    border: 3px solid var(--accent);
+    border-radius: 16px;
+}
+
+#about p { font-size: 1.1rem; margin-bottom: 14px; }
 
 /* BUTTON */
 .btn {
     display: inline-block;
     padding: 10px 20px;
-    border-radius: 8px;
     border: 2px solid var(--accent);
+    border-radius: 8px;
     font: inherit;
     font-weight: 600;
     background: transparent;
     color: var(--text);
     cursor: pointer;
     margin-top: 20px;
-    transition: 0.2s;
+    transition: .2s;
 }
 
-.btn:hover {
-    transform: translateY(-3px);
-    background: var(--accent);
-    color: var(--bg);
-}
+.btn:hover { transform: translateY(-3px); }
+.btn:hover, .solid { background: var(--accent); color: var(--bg); }
 
-.solid {
-    background: var(--accent);
-    color: var(--bg);
-}
-
-/* SKILLS */
-.skills {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 14px;
-}
-
-.skills li {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* STYLE CARD & HOVER */
+.skills li, .card, .contact-form, .contacts a {
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: 12px;
-    padding: 40px 8px;
-    flex-direction: column;
-    gap: 12px;
-    font-size: 1.1rem;
-    font-weight: 600;
-    transition: 0.2s;
 }
 
-.skills li:hover {
+.skills li, .card, .contacts a { transition: .2s; }
+
+.skills li:hover, .card:hover, .contacts a:hover {
     transform: translateY(-4px);
     border-color: var(--accent);
 }
 
-/* PROJECTS */
-.grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
+/* SKILLS & PROJECTS */
+.skills, .grid { display: grid; }
 
-.card {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    overflow: hidden;
+.skills { grid-template-columns: repeat(3, 3fr); gap: 14px; }
+.grid { grid-template-columns: repeat(3, 3fr); gap: 20px; }
+
+.skills li, .card, .card-body {
     display: flex;
     flex-direction: column;
-    transition: 0.2s;
 }
 
-.card:hover {
-    transform: translateY(-5px);
-    border-color: var(--accent);
+.skills li {
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 40px 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
 }
 
-.card img {
-    width: 100%;
-    aspect-ratio: 16/10;
-    object-fit: cover;
-}
-
-.card-body {
-    padding: 14px 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    flex: 1;
-}
-
-.card-body h3 {
-    font-size: 1rem;
-}
+.card { overflow: hidden; }
+.card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.card-body { gap: 6px; padding: 14px 16px; flex: 1; }
+.card-body h3 { font-size: 1rem; }
 
 .card-link {
     margin-top: auto;
     color: var(--accent);
     font-weight: 600;
-    font-size: 0.88rem;
+    font-size: .88rem;
 }
 
-/* CONTACT: rata tengah */
-/* SOCIAL MEDIA */
-.contacts {
+/* TOMBOL PROJECT */
+.card-actions {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 28px;
-    padding: 16px 0;
+    gap: 8px;
+    margin-top: auto;
 }
 
-.contacts a {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    transition: transform 0.3s ease;
-}
-
-.contacts img {
-    width: 36px;
-    height: 36px;
-    object-fit: contain;
-}
-
-/* Efek hover */
-.contacts a:hover {
-    transform: translateY(-5px) scale(1.15);
-}
-
-/* Logo GitHub menjadi putih */
-.contacts a[href*="github"] img {
-    filter: brightness(0) invert(1);
-}
-
-/* Responsif mobile */
-@media (max-width: 420px) {
-    .contacts {
-        gap: 22px;
-    }
-
-    .contacts img {
-        width: 30px;
-        height: 30px;
-    }
-}
-
-.field {
-    display: grid;
-    gap: 4px;
-}
-
-.field label {
+.card-link {
+    flex: 1;
+    padding: 6px;
+    text-align: center;
+    font-size: .88rem;
     font-weight: 600;
-    font-size: 0.9rem;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    background: var(--accent);
+    color: var(--bg);
+    transition: .2s;
 }
 
-.field input,
-.field textarea {
-    resize: none;
+.card-link.download {
+    background: transparent;
+    color: var(--accent);
+}
+
+.card-link:hover { opacity: .8; }
+
+/* CONTACT & FORM */
+#contact { align-items: center; }
+
+.contact-wrap, .contact-form, .field { display: grid; }
+.contact-wrap { gap: 24px; width: 100%; max-width: 680px; }
+.contact-form { gap: 12px; padding: 20px; }
+.field { gap: 4px; }
+.field label { font-weight: 600; font-size: .9rem; }
+
+.field input, .field textarea {
     width: 100%;
     padding: 9px 11px;
-    border-radius: 8px;
     border: 1px solid var(--line);
+    border-radius: 8px;
     background: var(--bg);
     color: var(--text);
     font: inherit;
 }
 
-.field input:focus,
-.field textarea:focus {
+.field textarea { resize: none; }
+
+.field input:focus, .field textarea:focus {
     outline: none;
     border-color: var(--accent);
 }
 
+/* SOCIAL MEDIA */
 .contacts {
-    display: grid;
-    gap: 12px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 20px;
-}
-
-.contacts a {
     display: flex;
-    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 16px;
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 12px 16px;
-    transition: 0.2s;
 }
 
-.contacts a:hover {
-    transform: translateY(-3px);
-    border-color: var(--accent);
-}
-
-.contacts img {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-    flex-shrink: 0;
-}
-
-/* logo GitHub hitam dijadikan putih */
-.contacts a[href*="github"] img {
-    filter: brightness(0) invert(1);
-}
-
-.contacts span {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    overflow-wrap: anywhere;
-}
-
-.contacts small {
-    color: var(--muted);
-    font-size: 0.85rem;
-}
+.contacts a { display: grid; place-items: center; width: 64px; height: 64px; }
+.contacts img { width: 32px; height: 32px; object-fit: contain; }
+.contacts a:hover { box-shadow: 0 4px 15px #ffb54726; }
+.contacts a[href*="github"] img { filter: brightness(0) invert(1); }
 
 /* FOOTER */
 footer {
@@ -440,81 +301,70 @@ footer {
     padding: 20px 0;
     text-align: center;
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: .9rem;
 }
 
-footer p {
-    margin-inline: auto;
-}
+footer p { margin-inline: auto; }
 
+/* AKSESIBILITAS */
 :focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
 }
 
-/* RESPONSIF */
+/* RESPONSIF TABLET */
 @media (max-width: 900px) {
-    .grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+    .grid { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* RESPONSIF MOBILE */
 @media (max-width: 760px) {
-    .nav-toggle-label {
-        display: block;
-    }
+    .nav-toggle-label { display: block; }
+    #about { grid-template-columns: 1fr; gap: 24px; }
+
     .menu {
         position: absolute;
-        top: 64px;
-        left: 0;
-        right: 0;
+        inset: 64px 0 auto;
         background: var(--card);
         border-bottom: 1px solid var(--line);
         flex-direction: column;
         gap: 0;
-        padding: 0;
         max-height: 0;
         overflow: hidden;
         opacity: 0;
         visibility: hidden;
-        transition: 0.3s;
+        transition: .3s;
     }
+
     .nav-toggle:checked ~ .menu {
         max-height: 300px;
         opacity: 1;
         visibility: visible;
         padding: 8px 4%;
     }
+
     .menu a {
         display: block;
         padding: 10px 0;
         border-bottom: 1px solid var(--line);
     }
-    .menu li:last-child a {
-        border-bottom: 0;
-    }
-    main > section.hero {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
-    .photo {
-        order: -1;
-        max-width: 220px;
-    }
-    .skills {
-        grid-template-columns: repeat(3, 1fr);
-    }
-    .grid {
-        grid-template-columns: 1fr;
-    }
+
+    .menu li:last-child a { border: 0; }
+    main > .hero { grid-template-columns: 1fr; gap: 24px; }
+    .photo { order: -1; max-width: 220px; }
+    .skills { grid-template-columns: repeat(3, 1fr); }
+    .grid { grid-template-columns: 1fr; }
 }
 
+/* RESPONSIF HP KECIL */
 @media (max-width: 420px) {
-    .skills {
-        grid-template-columns: repeat(2, 1fr);
-    }
+    .skills { grid-template-columns: repeat(2, 1fr); }
+    .contacts { gap: 12px; }
+    .contacts a { width: 54px; height: 54px; }
+    .contacts img { width: 28px; height: 28px; }
 }
 
+/* PENGURANGAN ANIMASI */
 @media (prefers-reduced-motion: reduce) {
     * {
         animation: none !important;
