@@ -44,4 +44,5 @@ Palet warna :
 - Tanpa JavaScript: menu hamburger pakai CSS
 - CSS Variables: `:root` di `css/style.css`
 - Responsif: 360px / 768px / 1280px
-- Lighthouse: ![Screenshot Lighthouse](img/lighthouse.png)
+- Lighthouse: 
+- ![Screenshot Lighthouse](img/lighthouse.png)
