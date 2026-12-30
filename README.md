@@ -10,16 +10,6 @@ https://morax24.github.io/itw2026_project1_263040023/
 | Mata kuliah | Internet dan Teknologi Web (ITW) |
 | Tugas | Proyek 1 |
 
-## Isi website
-
-| Bagian | Isi |
-| --- | --- |
-| [Home](https://morax24.github.io/itw2026_project1_263040023/#home) | Nama, foto profil, dan tombol menuju daftar proyek. |
-| [About](https://morax24.github.io/itw2026_project1_263040023/#about) | Latar belakang, minat pada UI/UX, dan tujuan belajar pengembangan web. |
-| [Skills](https://morax24.github.io/itw2026_project1_263040023/#skills) | HTML, CSS, JavaScript, PHP, MySQL, dan Unity. |
-| [Projects](https://morax24.github.io/itw2026_project1_263040023/#projects) | Tangkapan layar, deskripsi singkat, dan tautan ke tiga karya. |
-| [Contact](https://morax24.github.io/itw2026_project1_263040023/#contact) | Formulir nama, email, dan pesan serta tautan Instagram, email, dan GitHub. |
-
 ## Desain
 
 ### Palet warna
