@@ -109,5 +109,8 @@ Sumber asli ikon Instagram (`ig.png`), Gmail (`gmail.png`), dan GitHub (`github.
 | 2026-12-29 | Gemini | Meninjau formulir dan tautan sosial | Perbaikan input email, penggunaan mailto, dan penggantian WhatsApp dengan Instagram. |
 
 ## Bonus yang diklaim
+- ` Screenshot Lighthouse DEKSTOP `
 ![Screenshot Lighthouse DEKSTOP](img/lighthouse_dekstop.png)
+
+- ` Screenshot Lighthouse MOBILE `
 ![Screenshot Lighthouse MOBILE](img/lighthouse_mobile.png)
