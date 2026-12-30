@@ -348,11 +348,6 @@ h1 {
   transition: 0.2s;
 }
 
-.card-link.download {
-  background: transparent;
-  color: var(--accent);
-}
-
 .card-link:hover {
   opacity: 0.8;
 }
