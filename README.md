@@ -38,27 +38,6 @@ Saya memilih biru tua sebagai latar agar foto dan tangkapan layar proyek menonjo
 ### Tipografi
 
 - **Sora** memberi bentuk yang tegas pada nama dan judul setiap bagian. Ukuran judul utama mengikuti lebar layar melalui `clamp(2.5rem, 6vw, 4.5rem)`.
-- **Figtree** digunakan untuk paragraf, navigasi, dan formulir karena mudah dibaca pada ukuran kecil. Panjang paragraf dibatasi hingga `62ch` agar baris teks tetap nyaman dibaca di layar lebar.
-
-### Tata letak responsif
-
-Saya menggunakan CSS Grid untuk menyusun foto dan teks serta membagi kartu ke dalam kolom. Flexbox mengatur jarak antara tautan navigasi, tombol proyek, dan ikon kontak. Lebar konten dibatasi dengan `min(1080px, 92%)`.
-
-CSS menggunakan pendekatan *desktop-first* dengan media query pada 900px, 760px, dan 420px. Berikut susunan yang ditetapkan dalam CSS untuk tiga ukuran acuan.
-
-| Lebar layar | Navigasi | Skills | Projects |
-| --- | --- | --- | --- |
-| 1280px | Horizontal | 3 kolom | 3 kolom |
-| 768px | Horizontal | 3 kolom | 2 kolom |
-| 360px | Hamburger | 2 kolom | 1 kolom |
-
-### Navigasi, interaksi, dan aksesibilitas
-
-- Header menggunakan `position: sticky` agar tetap terlihat saat halaman digulir. `scroll-padding-top` menyediakan ruang untuk header saat pengunjung memilih tautan bagian.
-- Pada layar selebar 760px atau kurang, label hamburger mengubah status checkbox. Selector `.nav-toggle:checked ~ .menu` menampilkan daftar tautan saat checkbox tercentang.
-- Tautan, tombol, dan kartu menggunakan transisi 200 ms saat penunjuk diarahkan ke elemen. Menu hamburger menggunakan transisi 300 ms.
-- Animasi `@keyframes fade` menampilkan nama dan foto profil secara bertahap dengan perubahan `opacity` dan `transform`.
-- Setiap kolom formulir memiliki label yang terhubung melalui `for` dan `id`. Penanda fokus membantu pengguna keyboard mengenali elemen aktif.
 
 ## Kredit aset
 
